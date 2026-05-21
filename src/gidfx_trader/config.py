@@ -77,8 +77,8 @@ class RiskConfig:
     trailing_stop_enabled: bool = True
     trailing_stop_atr_multiplier: float = 1.5
     sizing_method: str = "fixed_risk"
-    fixed_lot_size: float = 0.01
-    min_lot: float = 0.01
+    fixed_lot_size: float = 0.20
+    min_lot: float = 0.20
     loss_cooldown: int = 300
 
 

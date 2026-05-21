@@ -109,10 +109,10 @@ risk:
 
   # Position sizing method: "fixed_risk" or "fixed_lot"
   sizing_method: "fixed_risk"
-  fixed_lot_size: 0.01        # Used only if sizing_method is "fixed_lot"
+  fixed_lot_size: 0.20        # Used only if sizing_method is "fixed_lot"
 
-  # Minimum lot size
-  min_lot: 0.01
+  # Minimum lot size (Boom/Crash indices minimum is 0.20)
+  min_lot: 0.20
 
   # Cooldown after a losing trade (seconds)
   loss_cooldown: 300           # 5 minutes
